@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-PORTFOLIO="${PORTFOLIO_ROOT:-$HOME/Projects/rawshn-portfolio}"
+PORTFOLIO="${PORTFOLIO_ROOT:-$HOME/Projects/rawshn-hq}"
 TARGET_DIR="$PORTFOLIO/public/floro-remote"
 
 cd "$ROOT"
@@ -70,8 +70,8 @@ EOF
   git push origin main
 fi
 
-echo "Deploying rawshn-portfolio (rawshn.com/floro-remote)..."
+echo "Deploying rawshn-hq (hq.rawshn.com/floro-remote)..."
 vercel deploy --prod
 
 echo "Done."
-echo "  canonical: https://rawshn.com/floro-remote/"
+echo "  canonical: https://hq.rawshn.com/floro-remote/"
